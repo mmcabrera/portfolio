@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   agentRules: false,
   experimental: { agentUpgrade: false },
   poweredByHeader: false,
-  ...(pages !== undefined && { output: "export", basePath: pages }),
+  ...(pages !== undefined && { output: "export", basePath: pages, trailingSlash: true }),
 };
 
 export default nextConfig;
