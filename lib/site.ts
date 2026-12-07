@@ -1,3 +1,4 @@
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
-export const siteUrl = host ? `https://${host}` : "http://localhost:3000";
+// SITE_URL is set by the GitHub Pages workflow.
+export const siteUrl = process.env.SITE_URL ?? (vercel ? `https://${vercel}` : "http://localhost:3000");

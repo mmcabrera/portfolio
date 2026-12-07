@@ -11,10 +11,10 @@ const description =
   "Michael Cabrera builds and evaluates LLM agents and RAG systems. Selected work, experience and résumé.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(new URL(siteUrl).origin), // Next adds the base path itself
   title: { default: "Michael Cabrera, Senior AI Engineer", template: "%s | Michael Cabrera" },
   description,
-  openGraph: { type: "website", title: "Michael Cabrera, Senior AI Engineer", description, url: "/" },
+  openGraph: { type: "website", title: "Michael Cabrera, Senior AI Engineer", description, url: siteUrl },
   twitter: { card: "summary_large_image" },
 };
 
